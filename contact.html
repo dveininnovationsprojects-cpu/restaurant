@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact | Dakshin Spice House</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Dakshin Spice House for reservations, catering and feedback." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">DS</div>
+        <div class="brand-text">
+          <span class="brand-name">Dakshin Spice House</span>
+          <span class="brand-tag">Authentic South Indian · Veg & Non-Veg</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="index.html" class="">Home</a>
+        <a href="menu.html" class="">Menu</a>
+        <a href="order.html" class="">Order Online</a>
+        <a href="catering.html" class="">Catering</a>
+        <a href="gallery.html" class="">Gallery</a>
+        <a href="about.html" class="">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <h1>Contact & feedback</h1>
+          <p class="lead">
+            Table bookings, bulk orders, franchise interest or feedback – share your details and we’ll reach you as soon as possible.
+          </p>
+          <div class="contact-card">
+            <h2>Central contact</h2>
+            <p>
+              Dakshin Spice House<br />
+              5th Cross, Food Street<br />
+              Bengaluru – India
+            </p>
+            <p>
+              Phone: +91-90000-44556<br />
+              Email: orders@dakshinspice.in
+            </p>
+            <p class="small">
+              This front-end demo simulates a submission alert. In production, connect this form to email, WhatsApp or a CRM.
+            </p>
+          </div>
+        </div>
+        <div>
+          <form class="form" id="contactForm">
+            <div class="form-row">
+              <label for="name">Full name *</label>
+              <input type="text" id="name" required />
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone *</label>
+              <input type="tel" id="phone" required />
+            </div>
+            <div class="form-row">
+              <label for="enquiry">Enquiry type *</label>
+              <select id="enquiry" required>
+                <option value="">Select</option>
+                <option>General feedback</option>
+                <option>Order related</option>
+                <option>Catering / bulk order</option>
+                <option>Franchise interest</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="message">Message *</label>
+              <textarea id="message" rows="4" required placeholder="Share your thoughts or questions..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Dakshin Spice House</h4>
+        <p>Breakfast, lunch, tiffin and dinner – the way it tastes in home kitchens across Tamil Nadu, Karnataka, Kerala and Andhra.</p>
+      </div>
+      <div>
+        <h5>Central Kitchen</h5>
+        <p>
+          Dakshin Spice House<br />
+          5th Cross, Food Street<br />
+          Bengaluru – India
+        </p>
+      </div>
+      <div>
+        <h5>Order & Catering</h5>
+        <p>
+          +91-90000-44556<br />
+          orders@dakshinspice.in
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Dakshin Spice House. Demo front-end for a South Indian restaurant brand.</p>
+    </div>
+  </footer>
+  <div id="chatbot-root"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
